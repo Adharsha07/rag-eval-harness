@@ -1,0 +1,26 @@
+{"id": "q01", "question": "How many PTO days do full-time employees accrue per year?", "relevant_docs": ["pto-policy"], "answer": "15 days"}
+{"id": "q02", "question": "How many unused vacation days can roll over to next year?", "relevant_docs": ["pto-policy"], "answer": "5"}
+{"id": "q03", "question": "How far in advance must I request time off for an absence longer than three days?", "relevant_docs": ["pto-policy"], "answer": "two weeks"}
+{"id": "q04", "question": "When is a doctor's note required for sick leave?", "relevant_docs": ["sick-leave"], "answer": "after 3 consecutive sick days"}
+{"id": "q05", "question": "How many sick days does each employee get per year?", "relevant_docs": ["sick-leave"], "answer": "10"}
+{"id": "q06", "question": "Which days do hybrid employees work in the office?", "relevant_docs": ["remote-work"], "answer": "Tuesdays and Thursdays"}
+{"id": "q07", "question": "How large is the home office stipend?", "relevant_docs": ["remote-work"], "answer": "$500"}
+{"id": "q08", "question": "What are the core collaboration hours?", "relevant_docs": ["remote-work"], "answer": "10am to 3pm Eastern"}
+{"id": "q09", "question": "Within how many days must I submit expenses in Expensify?", "relevant_docs": ["expenses"], "answer": "30 days"}
+{"id": "q10", "question": "What is the meal per diem for international travel?", "relevant_docs": ["expenses"], "answer": "$85"}
+{"id": "q11", "question": "Which expenses need manager approval before the purchase?", "relevant_docs": ["expenses"], "answer": "over $1,000"}
+{"id": "q12", "question": "What is the hotel limit per night in New York City?", "relevant_docs": ["travel"], "answer": "$325"}
+{"id": "q13", "question": "Can I fly premium economy on a long flight?", "relevant_docs": ["travel"], "answer": "6 hours or longer"}
+{"id": "q14", "question": "What is the minimum password length?", "relevant_docs": ["it-security"], "answer": "14 characters"}
+{"id": "q15", "question": "Who do I call if my laptop is stolen?", "relevant_docs": ["it-security"], "answer": "IT helpdesk"}
+{"id": "q16", "question": "When must new hires finish security awareness training?", "relevant_docs": ["onboarding"], "answer": "within their first 14 days"}
+{"id": "q17", "question": "What percentage does the 401(k) match go up to?", "relevant_docs": ["benefits"], "answer": "4%"}
+{"id": "q18", "question": "How much is the yearly budget for courses and certifications?", "relevant_docs": ["benefits"], "answer": "$1,500"}
+{"id": "q19", "question": "In which review cycle are promotions decided?", "relevant_docs": ["performance-reviews"], "answer": "October"}
+{"id": "q20", "question": "How do I request access to a Snowflake role?", "relevant_docs": ["data-access"], "answer": "ServiceNow ticket"}
+{"id": "q21", "question": "How long can I be off work after having a baby?", "relevant_docs": ["parental-leave"], "answer": "16 weeks"}
+{"id": "q22", "question": "How often are work laptops replaced?", "relevant_docs": ["equipment"], "answer": "every 3 years"}
+{"id": "q23", "question": "What is the company's stock ticker symbol?", "relevant_docs": [], "answer": null}
+{"id": "q24", "question": "Does Northwind offer pet insurance?", "relevant_docs": [], "answer": null}
+{"id": "q25", "question": "What is the dress code for client meetings?", "relevant_docs": [], "answer": null}
+{"id": "q26", "question": "Is there a gym membership reimbursement?", "relevant_docs": [], "answer": null}

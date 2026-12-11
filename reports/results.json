@@ -1,0 +1,5552 @@
+[
+  {
+    "config": {
+      "retriever": "bm25",
+      "k": 1,
+      "chunk_words": 80,
+      "min_coverage": 0.4,
+      "name": "bm25-k1-c80-t0.4"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.818,
+      "token_f1": 0.214,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.808,
+      "outcomes": {
+        "correct": 18,
+        "retrieval_miss": 1,
+        "wrong_answer": 1,
+        "false_abstain": 2,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": "Absences longer than three working days must be requested at least two weeks in advance so your manager can plan coverage.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.17391304347826084,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": "Paid time off, which most people call vacation, gives employees time to rest away from work.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": "Employees choose either a MacBook Pro or a ThinkPad as their work laptop.",
+        "retrieved_docs": [
+          "equipment"
+        ],
+        "outcome": "wrong_answer",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "bm25",
+      "k": 1,
+      "chunk_words": 80,
+      "min_coverage": 0.5,
+      "name": "bm25-k1-c80-t0.5"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.818,
+      "token_f1": 0.214,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.808,
+      "outcomes": {
+        "correct": 18,
+        "retrieval_miss": 1,
+        "wrong_answer": 1,
+        "false_abstain": 2,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": "Absences longer than three working days must be requested at least two weeks in advance so your manager can plan coverage.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.17391304347826084,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": "Employees choose either a MacBook Pro or a ThinkPad as their work laptop.",
+        "retrieved_docs": [
+          "equipment"
+        ],
+        "outcome": "wrong_answer",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "bm25",
+      "k": 1,
+      "chunk_words": 80,
+      "min_coverage": 0.6,
+      "name": "bm25-k1-c80-t0.6"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.773,
+      "token_f1": 0.206,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.769,
+      "outcomes": {
+        "correct": 17,
+        "retrieval_miss": 1,
+        "wrong_answer": 0,
+        "false_abstain": 4,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": null,
+        "retrieved_docs": [
+          "equipment"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "bm25",
+      "k": 3,
+      "chunk_words": 80,
+      "min_coverage": 0.4,
+      "name": "bm25-k3-c80-t0.4"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.818,
+      "token_f1": 0.214,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.808,
+      "outcomes": {
+        "correct": 18,
+        "retrieval_miss": 1,
+        "wrong_answer": 1,
+        "false_abstain": 2,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy",
+          "benefits",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": "Absences longer than three working days must be requested at least two weeks in advance so your manager can plan coverage.",
+        "retrieved_docs": [
+          "pto-policy",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.17391304347826084,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave",
+          "parental-leave",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work",
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "data-access",
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel",
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "equipment",
+          "pto-policy"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding",
+          "it-security",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": "Paid time off, which most people call vacation, gives employees time to rest away from work.",
+        "retrieved_docs": [
+          "pto-policy",
+          "remote-work",
+          "travel"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": "Employees choose either a MacBook Pro or a ThinkPad as their work laptop.",
+        "retrieved_docs": [
+          "equipment",
+          "remote-work",
+          "onboarding"
+        ],
+        "outcome": "wrong_answer",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits",
+          "travel",
+          "equipment"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "remote-work"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "bm25",
+      "k": 3,
+      "chunk_words": 80,
+      "min_coverage": 0.5,
+      "name": "bm25-k3-c80-t0.5"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.818,
+      "token_f1": 0.214,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.808,
+      "outcomes": {
+        "correct": 18,
+        "retrieval_miss": 1,
+        "wrong_answer": 1,
+        "false_abstain": 2,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy",
+          "benefits",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": "Absences longer than three working days must be requested at least two weeks in advance so your manager can plan coverage.",
+        "retrieved_docs": [
+          "pto-policy",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.17391304347826084,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave",
+          "parental-leave",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work",
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "data-access",
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel",
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "equipment",
+          "pto-policy"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding",
+          "it-security",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy",
+          "remote-work",
+          "travel"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": "Employees choose either a MacBook Pro or a ThinkPad as their work laptop.",
+        "retrieved_docs": [
+          "equipment",
+          "remote-work",
+          "onboarding"
+        ],
+        "outcome": "wrong_answer",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits",
+          "travel",
+          "equipment"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "remote-work"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "bm25",
+      "k": 3,
+      "chunk_words": 80,
+      "min_coverage": 0.6,
+      "name": "bm25-k3-c80-t0.6"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.773,
+      "token_f1": 0.206,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.769,
+      "outcomes": {
+        "correct": 17,
+        "retrieval_miss": 1,
+        "wrong_answer": 0,
+        "false_abstain": 4,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy",
+          "benefits",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy",
+          "travel"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave",
+          "parental-leave",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work",
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "data-access",
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel",
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "equipment",
+          "pto-policy"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding",
+          "it-security",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy",
+          "remote-work",
+          "travel"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": null,
+        "retrieved_docs": [
+          "equipment",
+          "remote-work",
+          "onboarding"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits",
+          "travel",
+          "equipment"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "remote-work"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "tfidf",
+      "k": 1,
+      "chunk_words": 80,
+      "min_coverage": 0.4,
+      "name": "tfidf-k1-c80-t0.4"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.818,
+      "token_f1": 0.214,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.808,
+      "outcomes": {
+        "correct": 18,
+        "retrieval_miss": 1,
+        "wrong_answer": 1,
+        "false_abstain": 2,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": "Absences longer than three working days must be requested at least two weeks in advance so your manager can plan coverage.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.17391304347826084,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": "Paid time off, which most people call vacation, gives employees time to rest away from work.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": "Employees choose either a MacBook Pro or a ThinkPad as their work laptop.",
+        "retrieved_docs": [
+          "equipment"
+        ],
+        "outcome": "wrong_answer",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "tfidf",
+      "k": 1,
+      "chunk_words": 80,
+      "min_coverage": 0.5,
+      "name": "tfidf-k1-c80-t0.5"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.818,
+      "token_f1": 0.214,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.808,
+      "outcomes": {
+        "correct": 18,
+        "retrieval_miss": 1,
+        "wrong_answer": 1,
+        "false_abstain": 2,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": "Absences longer than three working days must be requested at least two weeks in advance so your manager can plan coverage.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.17391304347826084,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": "Employees choose either a MacBook Pro or a ThinkPad as their work laptop.",
+        "retrieved_docs": [
+          "equipment"
+        ],
+        "outcome": "wrong_answer",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "tfidf",
+      "k": 1,
+      "chunk_words": 80,
+      "min_coverage": 0.6,
+      "name": "tfidf-k1-c80-t0.6"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.773,
+      "token_f1": 0.206,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.769,
+      "outcomes": {
+        "correct": 17,
+        "retrieval_miss": 1,
+        "wrong_answer": 0,
+        "false_abstain": 4,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": null,
+        "retrieved_docs": [
+          "equipment"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "tfidf",
+      "k": 3,
+      "chunk_words": 80,
+      "min_coverage": 0.4,
+      "name": "tfidf-k3-c80-t0.4"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.818,
+      "token_f1": 0.214,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.808,
+      "outcomes": {
+        "correct": 18,
+        "retrieval_miss": 1,
+        "wrong_answer": 1,
+        "false_abstain": 2,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy",
+          "benefits",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": "Absences longer than three working days must be requested at least two weeks in advance so your manager can plan coverage.",
+        "retrieved_docs": [
+          "pto-policy",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.17391304347826084,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave",
+          "parental-leave",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work",
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "data-access",
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel",
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "equipment",
+          "pto-policy"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding",
+          "it-security",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": "Paid time off, which most people call vacation, gives employees time to rest away from work.",
+        "retrieved_docs": [
+          "pto-policy",
+          "remote-work",
+          "travel"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": "Employees choose either a MacBook Pro or a ThinkPad as their work laptop.",
+        "retrieved_docs": [
+          "equipment",
+          "remote-work",
+          "onboarding"
+        ],
+        "outcome": "wrong_answer",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits",
+          "travel",
+          "equipment"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "remote-work"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "tfidf",
+      "k": 3,
+      "chunk_words": 80,
+      "min_coverage": 0.5,
+      "name": "tfidf-k3-c80-t0.5"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.818,
+      "token_f1": 0.214,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.808,
+      "outcomes": {
+        "correct": 18,
+        "retrieval_miss": 1,
+        "wrong_answer": 1,
+        "false_abstain": 2,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy",
+          "benefits",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": "Absences longer than three working days must be requested at least two weeks in advance so your manager can plan coverage.",
+        "retrieved_docs": [
+          "pto-policy",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.17391304347826084,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave",
+          "parental-leave",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work",
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "data-access",
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel",
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "equipment",
+          "pto-policy"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding",
+          "it-security",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy",
+          "remote-work",
+          "travel"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": "Employees choose either a MacBook Pro or a ThinkPad as their work laptop.",
+        "retrieved_docs": [
+          "equipment",
+          "remote-work",
+          "onboarding"
+        ],
+        "outcome": "wrong_answer",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits",
+          "travel",
+          "equipment"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "remote-work"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  },
+  {
+    "config": {
+      "retriever": "tfidf",
+      "k": 3,
+      "chunk_words": 80,
+      "min_coverage": 0.6,
+      "name": "tfidf-k3-c80-t0.6"
+    },
+    "summary": {
+      "questions": 26,
+      "hit_rate": 0.955,
+      "mrr": 0.955,
+      "ndcg": 0.955,
+      "answer_accuracy": 0.773,
+      "token_f1": 0.206,
+      "groundedness": 1.0,
+      "abstention_accuracy": 0.75,
+      "overall_accuracy": 0.769,
+      "outcomes": {
+        "correct": 17,
+        "retrieval_miss": 1,
+        "wrong_answer": 0,
+        "false_abstain": 4,
+        "correct_abstain": 3,
+        "answered_unanswerable": 1
+      }
+    },
+    "records": [
+      {
+        "id": "q01",
+        "question": "How many PTO days do full-time employees accrue per year?",
+        "gold": "15 days",
+        "prediction": "Full-time employees accrue 15 days of PTO per year, earned evenly across each pay period.",
+        "retrieved_docs": [
+          "pto-policy",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2222222222222222,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q02",
+        "question": "How many unused vacation days can roll over to next year?",
+        "gold": "5",
+        "prediction": "Up to 5 unused PTO days roll over into the next calendar year.",
+        "retrieved_docs": [
+          "pto-policy",
+          "benefits",
+          "sick-leave"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.15384615384615385,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How far in advance must I request time off for an absence longer than three days?",
+        "gold": "two weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy",
+          "travel"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q04",
+        "question": "When is a doctor's note required for sick leave?",
+        "gold": "after 3 consecutive sick days",
+        "prediction": "A doctor's note is required only after 3 consecutive sick days.",
+        "retrieved_docs": [
+          "sick-leave",
+          "parental-leave",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.625,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q05",
+        "question": "How many sick days does each employee get per year?",
+        "gold": "10",
+        "prediction": "Every employee receives 10 paid sick days per year for their own illness, medical appointments, or caring for a sick family member.",
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "expenses"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.0909090909090909,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "Which days do hybrid employees work in the office?",
+        "gold": "Tuesdays and Thursdays",
+        "prediction": "Employees assigned to an office work on site on Tuesdays and Thursdays, and may work from home on other days.",
+        "retrieved_docs": [
+          "remote-work",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2727272727272727,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "How large is the home office stipend?",
+        "gold": "$500",
+        "prediction": "Every employee receives a one-time home office stipend of $500 for a desk, chair, or other workspace equipment.",
+        "retrieved_docs": [
+          "remote-work"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What are the core collaboration hours?",
+        "gold": "10am to 3pm Eastern",
+        "prediction": "Core collaboration hours are 10am to 3pm Eastern time, and meetings should be scheduled inside that window.",
+        "retrieved_docs": [
+          "remote-work",
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.38095238095238093,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q09",
+        "question": "Within how many days must I submit expenses in Expensify?",
+        "gold": "30 days",
+        "prediction": "Submit business expenses in Expensify within 30 days of the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "pto-policy"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.33333333333333337,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "What is the meal per diem for international travel?",
+        "gold": "$85",
+        "prediction": "The meal per diem is $60 per day for domestic travel and $85 per day for international travel.",
+        "retrieved_docs": [
+          "expenses",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q11",
+        "question": "Which expenses need manager approval before the purchase?",
+        "gold": "over $1,000",
+        "prediction": "Any single expense over $1,000 needs approval from your manager before the purchase.",
+        "retrieved_docs": [
+          "expenses",
+          "data-access",
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.2857142857142857,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q12",
+        "question": "What is the hotel limit per night in New York City?",
+        "gold": "$325",
+        "prediction": "The hotel limit is $250 per night, or $325 per night in New York City and San Francisco.",
+        "retrieved_docs": [
+          "travel",
+          "onboarding"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q13",
+        "question": "Can I fly premium economy on a long flight?",
+        "gold": "6 hours or longer",
+        "prediction": "Premium economy is allowed for flights of 6 hours or longer.",
+        "retrieved_docs": [
+          "travel",
+          "it-security"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5333333333333333,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q14",
+        "question": "What is the minimum password length?",
+        "gold": "14 characters",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q15",
+        "question": "Who do I call if my laptop is stolen?",
+        "gold": "IT helpdesk",
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "equipment",
+          "pto-policy"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q16",
+        "question": "When must new hires finish security awareness training?",
+        "gold": "within their first 14 days",
+        "prediction": "New hires must complete security awareness training within their first 14 days.",
+        "retrieved_docs": [
+          "onboarding",
+          "it-security",
+          "travel"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.5882352941176471,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q17",
+        "question": "What percentage does the 401(k) match go up to?",
+        "gold": "4%",
+        "prediction": "The 401(k) plan matches 100% of your contributions up to 4% of salary, and the match vests immediately.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.1111111111111111,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q18",
+        "question": "How much is the yearly budget for courses and certifications?",
+        "gold": "$1,500",
+        "prediction": "Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conference tickets.",
+        "retrieved_docs": [
+          "benefits"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.125,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q19",
+        "question": "In which review cycle are promotions decided?",
+        "gold": "October",
+        "prediction": "Promotions are decided only in the October cycle.",
+        "retrieved_docs": [
+          "performance-reviews"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.25,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q20",
+        "question": "How do I request access to a Snowflake role?",
+        "gold": "ServiceNow ticket",
+        "prediction": "To get access, open a ServiceNow ticket that names the Snowflake role you need and the business reason.",
+        "retrieved_docs": [
+          "data-access",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 1.0,
+        "token_f1": 0.23529411764705882,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q21",
+        "question": "How long can I be off work after having a baby?",
+        "gold": "16 weeks",
+        "prediction": null,
+        "retrieved_docs": [
+          "pto-policy",
+          "remote-work",
+          "travel"
+        ],
+        "outcome": "retrieval_miss",
+        "hit": 0.0,
+        "reciprocal_rank": 0.0,
+        "ndcg": 0.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q22",
+        "question": "How often are work laptops replaced?",
+        "gold": "every 3 years",
+        "prediction": null,
+        "retrieved_docs": [
+          "equipment",
+          "remote-work",
+          "onboarding"
+        ],
+        "outcome": "false_abstain",
+        "hit": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "contains_answer": 0.0,
+        "token_f1": 0.0,
+        "groundedness": null
+      },
+      {
+        "id": "q23",
+        "question": "What is the company's stock ticker symbol?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "sick-leave",
+          "pto-policy",
+          "equipment"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q24",
+        "question": "Does Northwind offer pet insurance?",
+        "gold": null,
+        "prediction": "Northwind offers medical, dental, and vision insurance.",
+        "retrieved_docs": [
+          "benefits",
+          "travel",
+          "equipment"
+        ],
+        "outcome": "answered_unanswerable",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": 1.0
+      },
+      {
+        "id": "q25",
+        "question": "What is the dress code for client meetings?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "it-security",
+          "remote-work"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      },
+      {
+        "id": "q26",
+        "question": "Is there a gym membership reimbursement?",
+        "gold": null,
+        "prediction": null,
+        "retrieved_docs": [
+          "expenses"
+        ],
+        "outcome": "correct_abstain",
+        "hit": null,
+        "reciprocal_rank": null,
+        "ndcg": null,
+        "contains_answer": null,
+        "token_f1": null,
+        "groundedness": null
+      }
+    ]
+  }
+]
