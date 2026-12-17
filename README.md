@@ -28,6 +28,110 @@ This repo labels every question in a golden set with exactly one of these outcom
 - **Sample data**: a 12-document fictional handbook and 26 golden questions, 4 of them deliberately unanswerable (`data/`)
 - **50 pytest tests**, including a regression test on the bundled benchmark
 
+## Architecture and flow
+
+### Architecture diagram
+
+This shows the parts of the project and how data moves between them, from the handbook files and golden questions down to the reports and the CI gate.
+
+```mermaid
+flowchart TB
+    subgraph Inputs["Inputs"]
+        direction LR
+        CORPUS[("data/corpus/*.md<br/>12 handbook pages")]
+        EVALSET[("data/eval_set.jsonl<br/>26 golden questions")]
+    end
+
+    subgraph Interface["Command line, cli.py"]
+        direction LR
+        EVALCMD["rag-eval eval<br/>config grid sweep"]
+        ASKCMD["rag-eval ask<br/>one question"]
+    end
+
+    subgraph Loading["Loading and validation, harness.py"]
+        direction LR
+        LOADC["load_corpus"]
+        LOADE["load_eval_set"]
+        VALID["validate<br/>relevant_docs exist"]
+    end
+
+    subgraph Pipeline["RAG pipeline"]
+        CHUNK["chunk_document<br/>text.py"]
+        RETR["build_retriever<br/>BM25Retriever or TfidfRetriever<br/>retrievers.py"]
+        ANS["ExtractiveAnswerer<br/>answerer.py<br/>answer or abstain"]
+        LLM["Your own Answerer<br/>for example an LLM call"]
+    end
+
+    subgraph Scoring["Scoring, metrics.py and harness.py"]
+        METRICS["metrics.py<br/>Hit at k, MRR, nDCG, accuracy,<br/>token F1, groundedness"]
+        OUTCOME["_outcome<br/>one label per question"]
+        SUMMARY["summarize<br/>one summary per config"]
+    end
+
+    subgraph Outputs["Outputs"]
+        direction LR
+        REPORTS[("reports/report.md<br/>reports/results.json")]
+        GATE{"Quality gate<br/>min hit rate and<br/>min accuracy flags"}
+        PRINTED["Answer, confidence<br/>and top chunks"]
+    end
+
+    CI["GitHub Actions ci.yml<br/>pytest, then eval gate"]
+
+    CORPUS --> LOADC
+    EVALSET --> LOADE
+    EVALCMD --> LOADC
+    EVALCMD --> LOADE
+    ASKCMD --> LOADC
+    LOADE --> VALID
+    LOADC --> VALID
+    VALID -- "eval" --> CHUNK
+    LOADC -- "ask" --> CHUNK
+    CHUNK --> RETR
+    RETR -- "top k chunks" --> ANS
+    LLM -.-> ANS
+    ANS --> METRICS
+    METRICS --> OUTCOME
+    OUTCOME --> SUMMARY
+    SUMMARY --> REPORTS
+    SUMMARY --> GATE
+    ANS -- "ask only" --> PRINTED
+    CI -.-> EVALCMD
+```
+
+Both commands start by loading the handbook with `load_corpus`; `rag-eval eval` also loads the golden questions and checks that every `relevant_docs` id exists in the corpus. The pages are cut into chunks, one of the two retrievers returns the top `k` chunks for a question, and the answerer either returns the best sentence or abstains. In `eval` mode every answer is scored by `metrics.py`, given one outcome label, and rolled up per config into the reports and the quality gate. The dotted line marks the plug-in point: any object with an `answer(question, hits)` method can replace the extractive answerer.
+
+### Step-by-step flow
+
+This is what one `rag-eval eval` run does, from the command to the exit code.
+
+```mermaid
+flowchart TD
+    START(["Start: rag-eval eval"]) --> LOAD["Load corpus and eval set"]
+    LOAD --> ROWS{"Eval rows parse<br/>and ids unique?"}
+    ROWS -- "no" --> BADROW(["Stop: ValueError"])
+    ROWS -- "yes" --> GRID["Build the config grid<br/>retriever x k x chunk words x min coverage"]
+    GRID --> NEXTCFG["Take the next config"]
+    NEXTCFG --> DOCS{"Every relevant_docs id<br/>is in the corpus?"}
+    DOCS -- "no" --> BADDOC(["Stop: ValueError"])
+    DOCS -- "yes" --> INDEX["Chunk documents and build the retriever"]
+    INDEX --> SEARCH["Retrieve the top k chunks for the next question"]
+    SEARCH --> COVER{"Best sentence covers at least<br/>min coverage of question terms?"}
+    COVER -- "no" --> ABSTAIN["Abstain: I don't know"]
+    COVER -- "yes" --> ANSWER["Return that sentence"]
+    ABSTAIN --> LABEL["Score metrics and assign one outcome label"]
+    ANSWER --> LABEL
+    LABEL --> MOREQ{"More questions?"}
+    MOREQ -- "yes" --> SEARCH
+    MOREQ -- "no" --> MORECFG{"More configs?"}
+    MORECFG -- "yes" --> NEXTCFG
+    MORECFG -- "no" --> REPORT["Print the comparison table<br/>and write reports if --out is set"]
+    REPORT --> GATECHECK{"Any config below<br/>--min-hit-rate or --min-accuracy?"}
+    GATECHECK -- "yes" --> FAIL(["Exit 1: gate failed"])
+    GATECHECK -- "no" --> PASS(["Exit 0"])
+```
+
+Bad eval files stop the run early: a row that does not parse, a duplicate id, or a `relevant_docs` id that is not in the corpus raises an error before any scoring. The main decision inside the loop is the abstention threshold: if no retrieved sentence covers enough of the question's terms, the pipeline says "I don't know" instead of answering. At the end, the gate compares every config with `--min-hit-rate` and `--min-accuracy`, and a single config below the bar returns exit code 1, which is what fails the CI build.
+
 ## Run it
 
 Requires Python 3.10+.
